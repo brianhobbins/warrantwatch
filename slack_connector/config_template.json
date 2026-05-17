@@ -1,0 +1,7 @@
+{
+  "slack_bot_token": "xoxb-your-bot-token-here",
+  "slack_app_token": "xapp-your-app-token-here",
+  "bot_name": "Agent Name",
+  "channel": "next-ng",
+  "response_mode": "hybrid"
+}

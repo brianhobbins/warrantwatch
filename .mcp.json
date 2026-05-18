@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slack-channel": {
+      "command": "/root/.bun/bin/bun",
+      "args": ["run", "/root/claude-code-slack-channel/server.ts"]
+    }
+  }
+}
